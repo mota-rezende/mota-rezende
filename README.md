@@ -11,8 +11,6 @@
   <a href="https://www.linkedin.com/in/lucas-rezende-mota/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:lucas.rezendee@outlook.com"><img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white"/></a>
   <a href="mailto:mota.rezende@protonmail.com"><img src="https://img.shields.io/badge/ProtonMail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white"/></a>
-  <a href="https://www.kaggle.com/lucasrezendemota"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
-  <a href="https://leetcode.com/mota-rezende/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 </p>
 
 ---
@@ -158,6 +156,7 @@ Innovation team in Private Banking covering exclusive funds under a Bahamas lice
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
   <img src="https://img.shields.io/badge/Bloomberg%20API-000000?style=for-the-badge&logo=bloomberg&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bloomberg%20BTTC%20Certified-000000?style=for-the-badge&logo=bloomberg&logoColor=white"/>
   <img src="https://img.shields.io/badge/Portfolio%20Analytics-0E7C61?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Market%20Data-1565C0?style=for-the-badge"/>
 </p>
@@ -169,39 +168,6 @@ Innovation team in Private Banking covering exclusive funds under a Bahamas lice
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
-</p>
-
----
-
-## 🏅 Licenses & Certifications
-
-- **DeepLearning.AI**: Neural Networks and Deep Learning · Generative AI with LLMs · Calculus for ML & Data Science
-- **IBM**: Databases and SQL for Data Science with Python · Data Visualization with Python
-- **University of Michigan**: Applied Machine Learning in Python
-- **Bloomberg**: Bloomberg Technical Training Certification (BTTC)
-- **Others**: Technology in Capital Markets (B3) · C Programming (Alura) · Defense Economics (IEL)
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mota-rezende&show_icons=true&hide_border=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mota-rezende&layout=compact&hide_border=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mota-rezende&hide_border=true&theme=tokyonight" />
-</p>
-
----
-
-## 🧩 Problem Solving
-
-<p align="center">
-  <a href="https://leetcode.com/mota-rezende/">
-    <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&labelColor=black&color=%23ffa116&label=LeetCode%20Solved&query=solvedOverTotal&url=https%3A%2F%2Fleetcode-badge.vercel.app%2Fapi%2Fusers%2Fmota-rezende&logo=leetcode&logoColor=yellow"/>
-  </a>
 </p>
 
 ---
