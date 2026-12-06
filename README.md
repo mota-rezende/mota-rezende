@@ -21,10 +21,10 @@
 
 I'm a **Projects & Development Analyst at UBS** in São Paulo, part of the **Multi-Family Office (MFO)** team in Private Banking, also supporting **Offshore Structures**. My work sits where **application development, market data and Python** meet: I turn financial data into tools that people use every day.
 
-- 🏦 **Market data & analytics** — Bloomberg Terminal API integrated with Python for FX, dividends, prices, NDOs and other derivatives, plus security reference data
-- 🤖 **AI in production** — embedding AI capabilities directly into applications and automations
-- 📊 **Portfolio analytics** — performance calculations, automated portfolio analysis and Streamlit monitoring dashboards
-- 🔄 **Data engineering** — extracting and consolidating data from multiple custodians, end-to-end ETL in Python
+- 🏦 **Market data & analytics**: Bloomberg Terminal API integrated with Python for FX, dividends, prices, NDOs and other derivatives, plus security reference data
+- 🤖 **AI in production**: embedding AI capabilities directly into applications and automations
+- 📊 **Portfolio analytics**: performance calculations, automated portfolio analysis and Streamlit monitoring dashboards
+- 🔄 **Data engineering**: extracting and consolidating data from multiple custodians, end-to-end ETL in Python
 - 🎓 **Aerospace Engineering & B.Sc. in Science and Technology** student at **UFABC**
 - ⚡ Started in an **electronics R&D lab**, designing circuits and PCBs
 
@@ -39,7 +39,7 @@ I'm a **Projects & Development Analyst at UBS** in São Paulo, part of the **Mul
 ## 💼 Experience
 
 <details open>
-<summary><b>🏦 Projects & Development Analyst – Multi-Family Office (MFO)</b> · UBS · <i>Mar 2025 – Present</i></summary>
+<summary><b>🏦 Projects & Development Analyst - Multi-Family Office (MFO)</b> · UBS · <i>Mar 2025 - Present</i></summary>
 <br/>
 
 - Integrated the **Bloomberg Terminal API** with Python for market data extraction and calculations (FX, dividends, prices, NDOs and other derivatives, security reference data)
@@ -50,10 +50,10 @@ I'm a **Projects & Development Analyst at UBS** in São Paulo, part of the **Mul
 </details>
 
 <details>
-<summary><b>💡 Innovation Intern – Offshore Structures</b> · Credit Suisse · <i>Nov 2023 – Feb 2025</i></summary>
+<summary><b>💡 Innovation Intern - Offshore Structures</b> · Credit Suisse · <i>Nov 2023 - Feb 2025</i></summary>
 <br/>
 
-Innovation team in Private Banking covering exclusive funds under a Bahamas license. Retained through the Credit Suisse–UBS integration and hired as an analyst.
+Innovation team in Private Banking covering exclusive funds under a Bahamas license. Retained through the Credit Suisse-UBS integration and hired as an analyst.
 
 - Worked closely with colleagues in the Bahamas in an international environment
 - Built dashboards and **ETL pipelines** for the team responsible for NAV calculation of exclusive funds
@@ -72,7 +72,7 @@ Innovation team in Private Banking covering exclusive funds under a Bahamas lice
 </details>
 
 <details>
-<summary><b>⚡ Electronics R&D Apprentice</b> · Metrô de São Paulo · <i>2014 – 2015</i></summary>
+<summary><b>⚡ Electronics R&D Apprentice</b> · Metrô de São Paulo · <i>2014 - 2015</i></summary>
 <br/>
 
 - Designed electronic circuits and PCB layouts
@@ -84,7 +84,7 @@ Innovation team in Private Banking covering exclusive funds under a Bahamas lice
 ## 🎓 Education
 
 ### 🚀 Federal University of ABC (UFABC)
-**B.Sc. Aerospace Engineering & Science and Technology** · *2021 – 2027*
+**B.Sc. Aerospace Engineering & Science and Technology** · *2021 - 2027*
 
 <table>
   <tr>
@@ -121,9 +121,9 @@ Innovation team in Private Banking covering exclusive funds under a Bahamas lice
 
 | | Institution | Program | Period |
 |:--:|:--|:--|:--:|
-| ⚛️ | **Unifesp** | Teaching Degree in Physics *(not completed)* | 2017 – 2019 |
+| ⚛️ | **Unifesp** | Teaching Degree in Physics *(not completed)* | 2017 - 2019 |
 | 💻 | **SENAI São Caetano do Sul** | Technical Degree, Information Technology | 2016 |
-| ⚡ | **SENAI São Paulo** | Technical Degree, Electronics | 2014 – 2015 |
+| ⚡ | **SENAI São Paulo** | Technical Degree, Electronics | 2014 - 2015 |
 
 ---
 
@@ -175,11 +175,11 @@ Innovation team in Private Banking covering exclusive funds under a Bahamas lice
 
 ## 🏅 Licenses & Certifications
 
-- **DeepLearning.AI** — Neural Networks and Deep Learning · Generative AI with LLMs · Calculus for ML & Data Science
-- **IBM** — Databases and SQL for Data Science with Python · Data Visualization with Python
-- **University of Michigan** — Applied Machine Learning in Python
-- **Bloomberg** — Bloomberg Technical Training Certification (BTTC)
-- **Others** — Technology in Capital Markets (B3) · C Programming (Alura) · Defense Economics (IEL)
+- **DeepLearning.AI**: Neural Networks and Deep Learning · Generative AI with LLMs · Calculus for ML & Data Science
+- **IBM**: Databases and SQL for Data Science with Python · Data Visualization with Python
+- **University of Michigan**: Applied Machine Learning in Python
+- **Bloomberg**: Bloomberg Technical Training Certification (BTTC)
+- **Others**: Technology in Capital Markets (B3) · C Programming (Alura) · Defense Economics (IEL)
 
 ---
 
